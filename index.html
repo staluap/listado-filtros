@@ -1,0 +1,45 @@
+<!-- ACTIVIDAD NF4 -->
+<!-- Desarrollo Web en Entorno Cliente - iFP 2025/2026 -->
+<!-- Paula Serrano Torrecillas -->
+
+<!-- Creamos la estructura HTML-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toon City</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <!-- Cabecera -->
+    <header>
+        <img src="imagen/logo.jpeg" alt="Toon City" class="logo"/>
+    </header>
+    <main>
+        <h1>Base de Usuarios</h1>
+        <!-- BOTÓN CARGAR USUARIOS -->
+        <button id="bt-carga">Cargar usuarios</button>
+        <!-- BUSCADOR / FILTRADO ID -->
+        <div id="buscador">
+            <label for="filtro">Buscar por id:</label>
+            <input type="number" id="filtro" placeholder="ej: 009">
+        </div>
+        <!-- MENSAJES ERROR -->
+        <p id="mensaje-error" style="color:red;"></p>
+        <!-- LISTADO TABLA -->
+        <table id="tabla"></table>
+    </main>
+    <!-- Footer que indica los datos básicos de la actividad y el logo del centro-->
+    <footer>
+        <p>ACTIVIDAD NF4 - DESARROLLO WEB EN ENTORNO CLIENTE
+        <br>Paula Serrano / 2025-2026</p>
+        <img src="imagen/ifp.png" class="ifp">
+    </footer>
+    <!-- Cargamos todos los archivos de javaScript-->
+    <script src="modelo.js"></script>
+    <script src="vista.js"></script>
+    <!-- El controlador maneja elementos de vista y modelo así que debe cargar después de estos o podría dar errores-->
+    <script src="controlador.js"></script>
+</body>
+</html>
